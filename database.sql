@@ -1,7 +1,8 @@
-CREATE DATABASE crud_db;
-USE crud_db;
+CREATE DATABASE ci3_crud;
 
-CREATE TABLE users (
+USE ci3_crud;
+
+CREATE TABLE students (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100),
     email VARCHAR(100),
